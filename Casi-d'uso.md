@@ -1,0 +1,1 @@
+[Documento](https://github.com/grosa1/crypto-trading-toolkit-android/raw/master/doc/crypto_trading_toolkit_use_cases.docx)
