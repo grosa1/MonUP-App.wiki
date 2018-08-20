@@ -1,1 +1,1 @@
-Documento casi d'uso [Download](https://github.com/grosa1/crypto-trading-toolkit-android/raw/master/doc/crypto_trading_toolkit_use_cases.docx)
+Documento casi d'uso [Download](https://github.com/grosa1/crypto-trading-toolkit-android/raw/master/doc/crypto_trading_toolkit_use_cases.pdf)
